@@ -269,6 +269,18 @@
                         </div>
                     </div>
                 </div>
+
+                <!-- Project 6 -->
+                <div class="project-card glass-card" onclick="openModal('project-modal-6')">
+                    <div class="project-img-placeholder" style="background-image: url('assets/proj6.png');"></div>
+                    <div class="project-info">
+                        <h3>Sign Language Kiosk</h3>
+                        <p>A real-time AI communication kiosk bridging the gap between Deaf individuals and bank employees using Indian Sign Language.</p>
+                        <div class="tech-stack mt-2">
+                            <span>React</span><span>PyTorch</span><span>CNN-BiLSTM</span><span>FastAPI</span>
+                        </div>
+                    </div>
+                </div>
             </div>
         </section>
 
@@ -487,6 +499,35 @@
                     </div>
                     <div class="modal-actions mt-4">
                         <a href="https://github.com/SupreetKaur2005/ML-Captcha" class="btn btn-secondary" target="_blank"><i class='bx bxl-github' ></i> GitHub Repo</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Project 6 Modal -->
+    <div id="project-modal-6" class="modal">
+        <div class="modal-content glass">
+            <span class="close" onclick="closeModal('project-modal-6')">&times;</span>
+            <h2>End-to-End Sign Language Perception & Communication Kiosk</h2>
+            <div class="modal-body grid-2">
+                <div>
+                   <div class="project-img-placeholder modal-img" style="background-image: url('assets/proj6.png');"></div>
+                </div>
+                <div>
+                    <h3>Problem & Solution</h3>
+                    <p>Millions of Deaf individuals face communication barriers in everyday banking interactions because most service environments rely heavily on spoken communication. Traditional solutions often require human interpreters, which are expensive, unavailable, or compromise privacy. Existing sign language systems also struggle with real-time performance, low accuracy, and lack of domain-specific understanding for banking conversations.</p>
+                    <p class="mt-2">To address this challenge, we developed a real-time bidirectional communication kiosk that enables seamless interaction between Deaf users and bank employees without requiring an interpreter.</p>
+                    <p class="mt-2">The system captures Indian Sign Language gestures through a webcam and processes them using Google MediaPipe for hand landmark extraction. These features are passed into a custom-built CNN-BiLSTM + Attention deep learning model trained on a dataset we created entirely from scratch, containing 78 banking-specific ISL signs and over 4,200 gesture sequences.</p>
+                    <p class="mt-2">The model translates gestures into text and speech in real time with under 100ms latency and 99.91% test accuracy. For employee-to-user communication, the system uses OpenAI Whisper to convert spoken responses into readable text.</p>
+                    <p class="mt-2">We also implemented a continuous learning feedback loop where employees can mark predictions as correct or incorrect, enabling future retraining and improving long-term model performance. The project was deployed using React, FastAPI, Socket.IO, Docker, Hugging Face Spaces, and Vercel to ensure scalability and low latency.</p>
+                    <h3>Tech Stack</h3>
+                    <div class="tech-stack mt-2">
+                        <span>React</span><span>Vite</span><span>FastAPI</span><span>Python</span><span>PyTorch</span><span>CNN-BiLSTM + Attention</span><span>MediaPipe</span><span>OpenAI Whisper</span><span>Socket.IO</span><span>Docker</span><span>Hugging Face Spaces</span><span>Vercel</span>
+                    </div>
+                    <div class="modal-actions mt-4">
+                        <a href="https://end-to-end-sign-language-pe-git-64bb38-ishitagarg1602s-projects.vercel.app/kiosk" class="btn btn-primary" target="_blank"><i class='bx bx-link-external'></i> Live Demo</a>
+                        <a href="https://github.com/Ishitagarg1602/End-to-End-Sign-Language-Perception-and-Communication-Kiosk" class="btn btn-secondary" target="_blank"><i class='bx bxl-github' ></i> GitHub Repo</a>
                     </div>
                 </div>
             </div>
